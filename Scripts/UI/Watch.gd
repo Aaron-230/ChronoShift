@@ -64,3 +64,18 @@ func updateDial(Animate: bool) -> void:
 func _on_resume_pressed():
 	self.hide()
 	get_tree().paused = false
+
+func _on_past_pressed() -> void:
+	FluxCapacitor.changeTime("Past")
+	self.hide()
+	get_tree().paused = false
+
+func _on_present_pressed() -> void:
+	FluxCapacitor.changeTime("Present")
+	self.hide()
+	get_tree().paused = false
+
+func _on_future_pressed() -> void:
+	FluxCapacitor.changeTime("Future")
+	self.hide()
+	get_tree().paused = false

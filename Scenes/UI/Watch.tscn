@@ -164,3 +164,6 @@ text = "Future"
 layout_mode = 2
 
 [connection signal="pressed" from="Resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="Screen/Scroll/Options/Past" to="." method="_on_past_pressed"]
+[connection signal="pressed" from="Screen/Scroll/Options/Present" to="." method="_on_present_pressed"]
+[connection signal="pressed" from="Screen/Scroll/Options/Future" to="." method="_on_future_pressed"]

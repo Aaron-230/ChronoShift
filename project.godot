@@ -14,6 +14,10 @@ config/name="ChronoShift"
 config/tags=PackedStringArray("in_development")
 config/features=PackedStringArray("4.7", "Mobile")
 
+[autoload]
+
+FluxCapacitor="*uid://cja5ekgm0wk8e"
+
 [display]
 
 window/size/viewport_width=1280
