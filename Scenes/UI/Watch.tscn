@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://duvr2afm64y4x"]
+
+[ext_resource type="Script" uid="uid://cda03g31k3uyy" path="res://Scripts/UI/Watch.gd" id="1_6xrap"]
+[ext_resource type="Texture2D" uid="uid://cbjeywdf4rso6" path="res://Assets/UI/Menu/Watch/PNG SpriteSheet/SpriteSheet.png" id="1_4330h"]
+[ext_resource type="FontFile" uid="uid://df6mkoa7ufd2g" path="res://Assets/UI/Fonts/BoldPixels/boldpixels.ttf" id="2_j4djq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yanyw"]
+atlas = ExtResource("1_4330h")
+region = Rect2(55, 50, 50, 76)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6xrap"]
+atlas = ExtResource("1_4330h")
+region = Rect2(1104, 72, 56, 32)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pvd68"]
+texture = SubResource("AtlasTexture_6xrap")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pvd68"]
+atlas = ExtResource("1_4330h")
+region = Rect2(1104, 104, 56, 32)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0rqte"]
+texture = SubResource("AtlasTexture_pvd68")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_6xrap"]
+load_path = "res://.godot/imported/SpriteSheet.png-4641b5240a1ad133ecf04b0499d135fc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vt1gy"]
+atlas = SubResource("CompressedTexture2D_6xrap")
+region = Rect2(1712, 192, 32, 56)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1w4dl"]
+texture = SubResource("AtlasTexture_vt1gy")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0rqte"]
+atlas = SubResource("CompressedTexture2D_6xrap")
+region = Rect2(1160, 192, 40, 56)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6xrap"]
+texture = SubResource("AtlasTexture_0rqte")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j4djq"]
+atlas = ExtResource("1_4330h")
+region = Rect2(407, 69, 410, 74)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4330h"]
+texture = SubResource("AtlasTexture_j4djq")
+
+[node name="Watch" type="CanvasLayer" unique_id=1369519448]
+process_mode = 3
+script = ExtResource("1_6xrap")
+
+[node name="Panel" type="Panel" parent="." unique_id=698149635]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Assembly" type="TextureRect" parent="." unique_id=1198891311]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -230.0
+offset_top = -20.0
+offset_right = 230.0
+offset_bottom = 740.0
+grow_horizontal = 2
+texture = SubResource("AtlasTexture_yanyw")
+
+[node name="Home" type="Button" parent="." unique_id=493799004]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -208.0
+offset_top = -80.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxTexture_pvd68")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_0rqte")
+theme_override_styles/hover = SubResource("StyleBoxTexture_pvd68")
+theme_override_styles/focus = SubResource("StyleBoxTexture_pvd68")
+
+[node name="Resume" type="Button" parent="." unique_id=1733229494]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -128.0
+offset_right = 96.0
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxTexture_1w4dl")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_6xrap")
+theme_override_styles/hover = SubResource("StyleBoxTexture_1w4dl")
+theme_override_styles/focus = SubResource("StyleBoxTexture_1w4dl")
+
+[node name="Screen" type="VBoxContainer" parent="." unique_id=230062246]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -110.0
+offset_top = -100.0
+offset_right = 110.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Screen" unique_id=556706059]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_j4djq")
+theme_override_font_sizes/font_size = 40
+text = "Time Travel 
+Watch"
+horizontal_alignment = 1
+
+[node name="Scroll" type="ScrollContainer" parent="Screen" unique_id=424484008]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_vertical = 6
+mouse_filter = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="Options" type="VBoxContainer" parent="Screen/Scroll" unique_id=756337464]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 6
+alignment = 1
+
+[node name="TopSpacer" type="Control" parent="Screen/Scroll/Options" unique_id=1625892664]
+layout_mode = 2
+
+[node name="Past" type="Button" parent="Screen/Scroll/Options" unique_id=209327524]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_j4djq")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_4330h")
+text = "Past"
+
+[node name="Present" type="Button" parent="Screen/Scroll/Options" unique_id=990443692]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_j4djq")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_4330h")
+text = "Present"
+
+[node name="Future" type="Button" parent="Screen/Scroll/Options" unique_id=167071060]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_j4djq")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_4330h")
+text = "Future"
+
+[node name="BottomSpacer" type="Control" parent="Screen/Scroll/Options" unique_id=1384892355]
+layout_mode = 2
+
+[connection signal="pressed" from="Resume" to="." method="_on_resume_pressed"]

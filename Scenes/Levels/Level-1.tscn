@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://j3kyftt1ro7m" path="res://Assets/Tileset/Nature Platformer Tileset/nature-paltformer-tileset-16x16.png" id="1_3gigh"]
 [ext_resource type="PackedScene" uid="uid://boepwuglbtlft" path="res://Scenes/Player.tscn" id="2_3gigh"]
+[ext_resource type="PackedScene" uid="uid://vpfcqdo1ag7l" path="res://Scenes/UI/HUD.tscn" id="3_6u60d"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3gigh"]
 texture = ExtResource("1_3gigh")
@@ -416,3 +417,9 @@ tile_set = SubResource("TileSet_5hdhp")
 
 [node name="Camera" type="Camera2D" parent="Player" unique_id=614053155]
 zoom = Vector2(2, 2)
+limit_left = -760
+limit_top = -1400
+limit_right = 10400
+limit_bottom = 654
+
+[node name="HUD" parent="." unique_id=1897291976 instance=ExtResource("3_6u60d")]
