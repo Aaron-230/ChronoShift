@@ -14,3 +14,6 @@ func changeTime(wantedTime: String):
 		currentTime = wantedTime
 	else:
 		print("Please check the argument!!!")
+
+func resetGame():
+	currentTime = "Present"

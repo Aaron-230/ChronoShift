@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://d0j0wn4ptjbof"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_oybhc"]
+
+[node name="Coin" type="Area2D" unique_id=1819251330]
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=577630782]
+sprite_frames = SubResource("SpriteFrames_oybhc")
+
+[node name="CollisionShape" type="CollisionShape2D" parent="." unique_id=1736367007]

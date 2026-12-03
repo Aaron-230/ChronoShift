@@ -6,6 +6,7 @@ extends CanvasLayer
 var currentButton: int = 0
 var animationDuration: float = 0.25
 var activeTween: Tween
+var Called: bool = false
 
 func _ready() -> void:
 	self.hide()
@@ -14,10 +15,16 @@ func _ready() -> void:
 	for Buttons in Options:
 		Buttons.pivot_offset = Buttons.size / 2.0
 
+func _process(_delta: float) -> void:
+	if Called:
+		await get_tree().create_timer(30).timeout
+		Called = false
+
 func _input(event: InputEvent) -> void:
-	if Input.is_action_just_pressed("Watch"):
+	if Input.is_action_just_pressed("Watch") and not Called:
 		get_tree().paused = true
 		self.show()
+		Called = true
 	
 	if Scroll.focus_entered:
 		if event.is_action_pressed("scrollUp"):
@@ -64,6 +71,7 @@ func updateDial(Animate: bool) -> void:
 func _on_resume_pressed():
 	self.hide()
 	get_tree().paused = false
+	Called = false
 
 func _on_past_pressed() -> void:
 	FluxCapacitor.changeTime("Past")
