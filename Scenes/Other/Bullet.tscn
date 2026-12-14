@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cgbyjbknisxdh"]
+
+[ext_resource type="Script" uid="uid://byxfvifwe3wmf" path="res://Scripts/Others/Bullet.gd" id="1_5vbus"]
+[ext_resource type="Texture2D" uid="uid://y4c3x2me0hje" path="res://Assets/Characters/Actions/Guns 2/5 Bullets/1.png" id="1_srhug"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5vbus"]
+size = Vector2(6, 2)
+
+[node name="Bullet" type="Area2D" unique_id=469999876]
+script = ExtResource("1_5vbus")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=408976937]
+texture = ExtResource("1_srhug")
+
+[node name="CollisionShape" type="CollisionShape2D" parent="." unique_id=1178449249]
+shape = SubResource("RectangleShape2D_5vbus")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=882593380]
+lifetime = 0.4
+gravity = Vector2(0, 0)

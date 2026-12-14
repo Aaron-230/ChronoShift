@@ -302,9 +302,6 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_oybhc"]
 size = Vector2(20, 29)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhhdu"]
-size = Vector2(17, 33)
-
 [node name="Player" type="CharacterBody2D" unique_id=1893866454]
 script = ExtResource("1_kyqiw")
 
@@ -315,12 +312,3 @@ animation = &"Special Attack"
 [node name="CollisionShape" type="CollisionShape2D" parent="." unique_id=1308715603]
 position = Vector2(-10, 9.5)
 shape = SubResource("RectangleShape2D_oybhc")
-
-[node name="Hitbox" type="Area2D" parent="." unique_id=1447878544]
-
-[node name="Shape" type="CollisionShape2D" parent="Hitbox" unique_id=829603623]
-position = Vector2(-4.5, 7.5)
-shape = SubResource("RectangleShape2D_bhhdu")
-
-[connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]
-[connection signal="body_exited" from="Hitbox" to="." method="_on_hitbox_body_exited"]
