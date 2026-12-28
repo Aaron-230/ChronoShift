@@ -21,6 +21,30 @@ This game is made using Godot and You can play this game in [Itch.io](https://it
 
 [DEMO LINK!!!](https://lowspecdev.itch.io/chronoshift)
 
+You can set the project up on Godot to develop the game or add any nice or cool features by following these steps:
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Aaron-230/ChronoShift.git
+   cd ChronoShift
+   ```
+
+2. **Open the project in Godot**
+   - Launch the Godot Project Manager.
+   - Click **Import** (or **Scan**), select the cloned `ChronoShift` folder, and open `project.godot`.
+
+3. **Run the game**
+   - Press `F5` (or click the **Play** button in the top-right corner) to run the main scene.
+   - To test a specific scene directly, open it in the editor and press `F6`.
+
+### Optional: Export a Local Build
+
+1. In Godot, go to **Project > Export...**.
+2. Add an export preset for your target OS (and install export templates if prompted).
+3. Click **Export Project** to generate a standalone executable.
+
+## Contributing!!!
+
 Feel Free to make contributions to the project to add new mechanics and maybe an combat system! Any contributions you make are **greatly appreciated**.
 Here is how to contribute to the project!
 
