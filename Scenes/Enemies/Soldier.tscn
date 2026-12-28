@@ -373,6 +373,9 @@ animations = [{
 size = Vector2(24, 66)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_udc7x"]
+radius = 640.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mblhv"]
 radius = 480.0
 
 [node name="Soldier" type="CharacterBody2D" unique_id=182780731]
@@ -396,5 +399,12 @@ position = Vector2(34, 14.5)
 [node name="Area" type="CollisionShape2D" parent="Detection" unique_id=745859318]
 shape = SubResource("CircleShape2D_udc7x")
 
+[node name="Zone" type="Area2D" parent="." unique_id=1048616147]
+
+[node name="Area" type="CollisionShape2D" parent="Zone" unique_id=412004731]
+shape = SubResource("CircleShape2D_mblhv")
+
 [connection signal="body_entered" from="Detection" to="." method="_on_detection_body_entered"]
 [connection signal="body_exited" from="Detection" to="." method="_on_detection_body_exited"]
+[connection signal="body_entered" from="Zone" to="." method="_on_zone_body_entered"]
+[connection signal="body_exited" from="Zone" to="." method="_on_zone_body_exited"]

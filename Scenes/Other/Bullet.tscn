@@ -18,3 +18,5 @@ shape = SubResource("RectangleShape2D_5vbus")
 [node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=882593380]
 lifetime = 0.4
 gravity = Vector2(0, 0)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

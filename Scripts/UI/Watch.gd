@@ -17,7 +17,7 @@ func _ready() -> void:
 
 func _process(_delta: float) -> void:
 	if Called:
-		await get_tree().create_timer(30).timeout
+		await get_tree().create_timer(5).timeout
 		Called = false
 
 func _input(event: InputEvent) -> void:

@@ -1,13 +1,15 @@
 [gd_scene format=3 uid="uid://boepwuglbtlft"]
 
 [ext_resource type="Script" uid="uid://b5e25qvk4qvst" path="res://Scripts/Player.gd" id="1_kyqiw"]
-[ext_resource type="Texture2D" uid="uid://kgju5fo0sug" path="res://Assets/Characters/1 Biker/Biker_idle.png" id="1_rpqav"]
-[ext_resource type="Texture2D" uid="uid://c3rdgewfkbjh8" path="res://Assets/Characters/1 Biker/Biker_attack3.png" id="2_52ee3"]
-[ext_resource type="Texture2D" uid="uid://crpm8fenhkney" path="res://Assets/Characters/1 Biker/Biker_attack1.png" id="2_bhhdu"]
-[ext_resource type="Texture2D" uid="uid://dpeul6ebmuht4" path="res://Assets/Characters/1 Biker/Biker_death.png" id="2_nn08x"]
-[ext_resource type="Texture2D" uid="uid://boactqn2sgssq" path="res://Assets/Characters/1 Biker/Biker_hurt.png" id="3_52ee3"]
-[ext_resource type="Texture2D" uid="uid://c1w135e3jnpl1" path="res://Assets/Characters/1 Biker/Biker_jump.png" id="5_bhhdu"]
-[ext_resource type="Texture2D" uid="uid://0t7o43vp6y2" path="res://Assets/Characters/1 Biker/Biker_run.png" id="6_megsn"]
+[ext_resource type="Texture2D" uid="uid://kgju5fo0sug" path="res://Assets/Characters/Biker/Biker_idle.png" id="1_rpqav"]
+[ext_resource type="Texture2D" uid="uid://c3rdgewfkbjh8" path="res://Assets/Characters/Biker/Biker_attack3.png" id="2_52ee3"]
+[ext_resource type="Texture2D" uid="uid://crpm8fenhkney" path="res://Assets/Characters/Biker/Biker_attack1.png" id="2_bhhdu"]
+[ext_resource type="Texture2D" uid="uid://dpeul6ebmuht4" path="res://Assets/Characters/Biker/Biker_death.png" id="2_nn08x"]
+[ext_resource type="Texture2D" uid="uid://boactqn2sgssq" path="res://Assets/Characters/Biker/Biker_hurt.png" id="3_52ee3"]
+[ext_resource type="Texture2D" uid="uid://c1w135e3jnpl1" path="res://Assets/Characters/Biker/Biker_jump.png" id="5_bhhdu"]
+[ext_resource type="Texture2D" uid="uid://0t7o43vp6y2" path="res://Assets/Characters/Biker/Biker_run.png" id="6_megsn"]
+[ext_resource type="Texture2D" uid="uid://dttab8hhhnak5" path="res://Assets/Characters/Actions/Melee/1 Characters/1 Biker/Attack.png" id="7_yoq75"]
+[ext_resource type="Texture2D" uid="uid://dm5i5tfat4mdg" path="res://Assets/Characters/Actions/Extra Animations/1/Walk.png" id="9_megsn"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xixlo"]
 atlas = ExtResource("2_bhhdu")
@@ -97,6 +99,30 @@ region = Rect2(96, 0, 48, 48)
 atlas = ExtResource("5_bhhdu")
 region = Rect2(144, 0, 48, 48)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_8p516"]
+atlas = ExtResource("7_yoq75")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fvoow"]
+atlas = ExtResource("7_yoq75")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v5fqo"]
+atlas = ExtResource("7_yoq75")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yf17c"]
+atlas = ExtResource("7_yoq75")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_awd2i"]
+atlas = ExtResource("7_yoq75")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o2sks"]
+atlas = ExtResource("7_yoq75")
+region = Rect2(240, 0, 48, 48)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_x63xi"]
 atlas = ExtResource("6_megsn")
 region = Rect2(0, 0, 48, 48)
@@ -152,6 +178,30 @@ region = Rect2(288, 0, 48, 48)
 [sub_resource type="AtlasTexture" id="AtlasTexture_rxg2u"]
 atlas = ExtResource("2_52ee3")
 region = Rect2(336, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_opqna"]
+atlas = ExtResource("9_megsn")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_00okb"]
+atlas = ExtResource("9_megsn")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6hr71"]
+atlas = ExtResource("9_megsn")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y6y60"]
+atlas = ExtResource("9_megsn")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vmcrb"]
+atlas = ExtResource("9_megsn")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_teras"]
+atlas = ExtResource("9_megsn")
+region = Rect2(240, 0, 48, 48)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_oybhc"]
 animations = [{
@@ -248,6 +298,29 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_8p516")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fvoow")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v5fqo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yf17c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_awd2i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o2sks")
+}],
+"loop": 0,
+"name": &"Melee",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_x63xi")
 }, {
 "duration": 1.0,
@@ -297,6 +370,29 @@ animations = [{
 "loop": 0,
 "name": &"Special Attack",
 "speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_opqna")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_00okb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6hr71")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y6y60")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vmcrb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_teras")
+}],
+"loop": 1,
+"name": &"Walk",
+"speed": 6.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_oybhc"]
@@ -307,7 +403,7 @@ script = ExtResource("1_kyqiw")
 
 [node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1367805360]
 sprite_frames = SubResource("SpriteFrames_oybhc")
-animation = &"Special Attack"
+animation = &"Walk"
 
 [node name="CollisionShape" type="CollisionShape2D" parent="." unique_id=1308715603]
 position = Vector2(-10, 9.5)

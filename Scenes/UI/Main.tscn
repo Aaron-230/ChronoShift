@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://dnt5x68rj3tr4"]
+
+[ext_resource type="Script" uid="uid://uq7d3dxwc2bh" path="res://Scripts/UI/Main.gd" id="1_5sfh5"]
+[ext_resource type="FontFile" uid="uid://df6mkoa7ufd2g" path="res://Assets/UI/Fonts/BoldPixels/boldpixels.ttf" id="1_fr3bv"]
+[ext_resource type="VideoStream" uid="uid://bfs0xtkmqnnkf" path="res://Assets/BG.ogv" id="2_dfu8n"]
+
+[node name="Main" type="CanvasLayer" unique_id=1807522152]
+script = ExtResource("1_5sfh5")
+
+[node name="BG" type="VideoStreamPlayer" parent="." unique_id=2073917722]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("2_dfu8n")
+autoplay = true
+expand = true
+loop = true
+
+[node name="Panel" type="Panel" parent="." unique_id=1376250915]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Container" type="VBoxContainer" parent="Panel" unique_id=289997993]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="Label" parent="Panel/Container" unique_id=1576181515]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_fr3bv")
+theme_override_font_sizes/font_size = 128
+text = "Chronoshift"
+
+[node name="Start" type="Button" parent="Panel/Container" unique_id=1905097854]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_fr3bv")
+theme_override_font_sizes/font_size = 32
+text = "Start Game"
+
+[node name="Exit" type="Button" parent="Panel/Container" unique_id=1923169627]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_fr3bv")
+theme_override_font_sizes/font_size = 32
+text = "Exit Game"
+
+[connection signal="pressed" from="Panel/Container/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Panel/Container/Exit" to="." method="_on_exit_pressed"]
