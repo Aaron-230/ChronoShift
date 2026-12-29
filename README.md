@@ -15,9 +15,11 @@ Q - Time Travel Watch
 
 Feel Free to try my Game and leave some Reviews and Recommendations for future Updates.
 
-This game is made using Godot and You can play this game in [Itch.io](https://itch.io/). You can find the playable link after the Image
+This game is made using Godot and You can play this game in [Itch.io](https://itch.io/). You can find the playable link after the Image and Gameplay Video
 
 ![Startup Menu](https://github.com/Aaron-230/ChronoShift/blob/main/Screenshot.PNG?raw=true)
+
+https://github.com/user-attachments/assets/e5654cf4-09ea-413a-9c12-e7bb26ff6352
 
 [DEMO LINK!!!](https://lowspecdev.itch.io/chronoshift)
 
